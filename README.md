@@ -49,11 +49,12 @@ Bastien
 │   ├── High school (general sciences / specialisation in astrophysics)
 │   ├── Medical school university
 │   ├── Psychology university
-│   └── Ericksonian Hypnotherapy
+│   ├── Ericksonian Hypnotherapy
+│   └── 42 Angoulême
 │
 ├── Code
-│   ├── 42 Angoulême
-│   └── C / C++ / Bash / Linux / Git / Software development / AI
+│   ├── Bash / Linux / Git / GDB / Valgrind / AI
+│   └── C / C++ / Python / Rust
 │
 ├── Sport
 │   ├── Judo
@@ -114,13 +115,10 @@ I prefer projects with depth. The kind that force you to think, fail, refine, an
 ## 👁️ current_focus
 
 Right now, I am mainly focused on:
-
-- continuing to grow as a therapist  
+  
 - progressing through the 42 curriculum  
-- strengthening my foundations in C, C++, and system-level thinking  
-- building real technical rigor  
-- exploring the bridges between clinical reasoning and software problem-solving  
-- creating work that reflects both precision and personality  
+- strengthening my foundations in Python, Rust, and system-level thinking   
+- evolving my career towards Technical Engineering and Customer Success Engineering 
 
 <br> 
 <br> 
